@@ -1,0 +1,12 @@
+{
+  "video_source": "s1.mp4",
+  "total_frames_processed": 3540,
+  "results": {
+    "in_count": 3,
+    "out_count": 1,
+    "total_people": 2
+  },
+  "processing_time_seconds": 48.72,
+  "status": "completed",
+  "timestamp": "2025-11-03T10:32:00"
+}

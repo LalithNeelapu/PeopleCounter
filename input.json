@@ -1,0 +1,10 @@
+{
+  "video_source": "/home/lalith/Documents/OPEN_CV/PeopleCounter/Videos/s1.mp4",
+  "frame_width": 640,
+  "frame_height": 480,
+  "resize_enabled": true,
+  "line_position_y": 350,
+  "detection_model": "HOG_SVM",
+  "tracking_enabled": true,
+  "timestamp": "2025-11-03T10:30:00"
+}

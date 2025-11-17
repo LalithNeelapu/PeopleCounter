@@ -1,0 +1,25 @@
+{
+  "project_name": "Real-Time People Counter using HOG + SVM",
+  "version": "1.0.0",
+  "developer": "Neelapu Lalith Ananda Reddy",
+  "created_on": "2025-11-03",
+  "description": "A real-time pedestrian detection and counting system using HOG + SVM with OpenCV in C++.",
+  "model_info": {
+    "type": "HOG + SVM (OpenCV default people detector)",
+    "framework": "OpenCV 4.x",
+    "requires_gpu": false,
+    "real_time_capability": true
+  },
+  "video_requirements": {
+    "recommended_resolution": "640x480",
+    "max_supported_resolution": "1920x1080",
+    "frame_rate": "24-30 fps"
+  },
+  "project_structure": {
+    "src": "source code",
+    "build": "compiled binaries",
+    "Videos": "test videos",
+    "outputs": "json logs & results"
+  },
+  "last_updated": "2025-11-03T10:35:00"
+}
